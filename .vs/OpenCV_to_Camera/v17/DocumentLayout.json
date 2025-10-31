@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Reinovo\\e.g\\Programming\\C#\\OpenCV_to_Camera\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BB5F2AF6-E469-41D8-8383-C493FA6A6197}|OpenCV_to_Camera\\OpenCV_to_Camera.csproj|e:\\reinovo\\e.g\\programming\\c#\\opencv_to_camera\\opencv_to_camera\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB5F2AF6-E469-41D8-8383-C493FA6A6197}|OpenCV_to_Camera\\OpenCV_to_Camera.csproj|solutionrelative:opencv_to_camera\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB5F2AF6-E469-41D8-8383-C493FA6A6197}|OpenCV_to_Camera\\OpenCV_to_Camera.csproj|E:\\Reinovo\\e.g\\Programming\\C#\\OpenCV_to_Camera\\opencv_to_camera\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{BB5F2AF6-E469-41D8-8383-C493FA6A6197}|OpenCV_to_Camera\\OpenCV_to_Camera.csproj|solutionrelative:opencv_to_camera\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 144,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "E:\\Reinovo\\e.g\\Programming\\C#\\OpenCV_to_Camera\\OpenCV_to_Camera\\Form1.cs",
+              "RelativeDocumentMoniker": "OpenCV_to_Camera\\Form1.cs",
+              "ToolTip": "E:\\Reinovo\\e.g\\Programming\\C#\\OpenCV_to_Camera\\OpenCV_to_Camera\\Form1.cs",
+              "RelativeToolTip": "OpenCV_to_Camera\\Form1.cs",
+              "ViewState": "AgIAALcCAAAAAAAAAAA8wIEDAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-23T10:14:22.692Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "E:\\Reinovo\\e.g\\Programming\\C#\\OpenCV_to_Camera\\OpenCV_to_Camera\\Form1.cs",
+              "RelativeDocumentMoniker": "OpenCV_to_Camera\\Form1.cs",
+              "ToolTip": "E:\\Reinovo\\e.g\\Programming\\C#\\OpenCV_to_Camera\\OpenCV_to_Camera\\Form1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "OpenCV_to_Camera\\Form1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-23T10:14:23.273Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
